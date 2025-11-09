@@ -1,0 +1,5 @@
+spaceship operator in vector does not work? if == is removed the != is not defined....
+
+error handling when reading with stringstream >> element
+
+fractions as primes
